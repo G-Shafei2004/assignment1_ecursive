@@ -1,6 +1,6 @@
-#Ghulam Ali Shafei_Group IT-2509
+# Ghulam Ali Shafei_Group IT-2509
 
-# Assignment 1 - Recursion
+# Assignment 1 - Recursion 
 
 ## Description
 10 recursive problems solving:
