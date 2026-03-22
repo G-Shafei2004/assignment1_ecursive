@@ -1,4 +1,4 @@
-##Ghulam Ali Shafei_Group IT-2509
+#Ghulam Ali Shafei_Group IT-2509
 
 # Assignment 1 - Recursion
 
@@ -18,12 +18,3 @@
 ## How to Run
 1. Open in IntelliJ
 2. Run `Main.java`
-3. Enter input for Problems 5 & 6
-
-## Requirements
-- Java 8+
-- No loops used
-- All recursive solutions
-
-## Author
-[Your Name]
